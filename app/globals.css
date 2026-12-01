@@ -1869,3 +1869,11 @@ a.partner-card:hover {
     animation-iteration-count: 1 !important;
   }
 }
+
+.measurement-choice { position: fixed; z-index: 1000; bottom: 16px; left: 16px; width: min(440px, calc(100vw - 32px)); padding: 18px; border: 1px solid #c5b891; border-radius: 12px; background: #fffdf7; color: #102c43; box-shadow: 0 4px 24px #0003; font: 14px/1.5 Arial, sans-serif; }
+.measurement-choice p { margin: 0 0 12px; }
+.measurement-choice a { color: inherit; text-decoration: underline; }
+.measurement-choice > div { display: flex; gap: 10px; }
+.measurement-choice button, .measurement-settings { cursor: pointer; border: 1px solid #102c43; border-radius: 6px; background: #fffdf7; color: #102c43; padding: 8px 16px; font: 14px/1.4 Arial, sans-serif; }
+.measurement-choice button { flex: 1; }
+.measurement-settings { display: block; margin: 12px auto; }

@@ -3,6 +3,7 @@ import { Cormorant_Garamond, Work_Sans } from "next/font/google";
 import { headers } from "next/headers";
 import "./globals.css";
 import { CartProvider } from "./components/CartProvider";
+import { GoogleMeasurement } from "./components/GoogleMeasurement";
 
 const display = Cormorant_Garamond({
   variable: "--font-display",
@@ -70,7 +71,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${display.variable} ${sans.variable}`}><CartProvider>{children}</CartProvider></body>
+      <body className={`${display.variable} ${sans.variable}`}><CartProvider>{children}</CartProvider><GoogleMeasurement /></body>
     </html>
   );
 }
